@@ -2,6 +2,9 @@
 
 > **Your Smart Digital Companion** · No API · No Backend · Runs 100% in the Browser
 
+
+https://3000-ib9iya3v5ts4gq39g712b-8f57ffe2.sandbox.novita.ai/
+
 ---
 
 ## 📋 Table of Contents
